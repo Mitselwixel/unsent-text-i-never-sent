@@ -1,3 +1,8 @@
+"""Write the unsent text (126 chars, one sentence) to /output/entry.txt.
+
+Good news, a house phone, and the one person who should hear it first.
+"""
+
 import os
 
 TEXT = (
